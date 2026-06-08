@@ -1,8 +1,8 @@
 using System.Collections.Generic;
-using PROJECTNAME.Interfaces;
+using Betrayal.Interfaces;
 using UnityEngine.SceneManagement;
 
-namespace PROJECTNAME.Utilities
+namespace Betrayal.Utilities
 {
 public class PersistentSystems : PersistentSingleton<PersistentSystems>
 {

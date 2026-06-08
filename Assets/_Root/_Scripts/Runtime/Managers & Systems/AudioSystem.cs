@@ -1,13 +1,13 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
-using PROJECTNAME.Utilities;
+using Betrayal.Utilities;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.Pool;
-using AudioType = PROJECTNAME.Utilities.Types.AudioType;
+using AudioType = Betrayal.Utilities.Types.AudioType;
 
-namespace PROJECTNAME.Systems
+namespace Betrayal.Systems
 {
 /// <summary>
 ///     Centralized audio playback system using pooled AudioSources.

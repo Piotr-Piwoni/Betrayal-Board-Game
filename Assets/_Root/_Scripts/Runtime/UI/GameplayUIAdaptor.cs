@@ -1,8 +1,8 @@
-﻿using PROJECTNAME.Managers;
+using Betrayal.Managers;
 using Sirenix.OdinInspector;
 using UnityEngine;
 
-namespace PROJECTNAME.UI
+namespace Betrayal.UI
 {
 public class GameplayUIAdaptor : UIAdaptor
 {

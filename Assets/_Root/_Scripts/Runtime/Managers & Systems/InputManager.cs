@@ -1,13 +1,13 @@
 using System;
 using System.Collections.Generic;
-using PROJECTNAME.Utilities;
-using PROJECTNAME.Utilities.Types;
+using Betrayal.Utilities;
+using Betrayal.Utilities.Types;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using DeviceType = PROJECTNAME.Utilities.Types.DeviceType;
+using DeviceType = Betrayal.Utilities.Types.DeviceType;
 
-namespace PROJECTNAME.Managers
+namespace Betrayal.Managers
 {
 /// <summary>
 ///     Centralized manager responsible for handling all player input.

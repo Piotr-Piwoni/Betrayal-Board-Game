@@ -1,11 +1,11 @@
-﻿using PROJECTNAME.Systems;
-using PROJECTNAME.Utilities;
-using PROJECTNAME.Utilities.Types;
+using Betrayal.Systems;
+using Betrayal.Utilities;
+using Betrayal.Utilities.Types;
 using Sirenix.OdinInspector;
 using Unity.Cinemachine;
 using UnityEngine;
 
-namespace PROJECTNAME.Managers
+namespace Betrayal.Managers
 {
 /// <summary>
 ///     Central authority responsible for high-level game state and lifecycle management.

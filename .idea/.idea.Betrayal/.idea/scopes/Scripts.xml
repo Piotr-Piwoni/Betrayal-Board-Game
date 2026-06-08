@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+  <scope name="Scripts" pattern="file:Assets/_Root/_Scripts//*" />
+</component>

@@ -1,11 +1,11 @@
 using System;
-using PROJECTNAME.Managers;
+using Betrayal.Managers;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using DeviceType = PROJECTNAME.Utilities.Types.DeviceType;
+using DeviceType = Betrayal.Utilities.Types.DeviceType;
 
-namespace PROJECTNAME
+namespace Betrayal
 {
 public class PlayerController : MonoBehaviour
 {
@@ -93,17 +93,14 @@ public class PlayerController : MonoBehaviour
 
 	private void HandleInteraction()
 	{
-		Debug.Log("Interaction Pressed!");
 	}
 
 	private void HandleJump()
 	{
-		Debug.Log("Jump Pressed!");
 	}
 
 	private void HandleMovementInput()
 	{
-		Debug.Log("Movement Input Detected!");
 	}
 
 	private void LookAround(Vector2 look)

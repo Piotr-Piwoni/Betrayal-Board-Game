@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using Unity.Cinemachine;
 using UnityEngine;
 
-namespace PROJECTNAME.Utilities
+namespace Betrayal.Utilities
 {
 [Serializable]
 public class HierarchyGroups

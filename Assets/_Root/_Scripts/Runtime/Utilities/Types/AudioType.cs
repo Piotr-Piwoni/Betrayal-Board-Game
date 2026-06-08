@@ -1,4 +1,4 @@
-﻿namespace PROJECTNAME.Utilities.Types
+namespace Betrayal.Utilities.Types
 {
 public enum AudioType
 {

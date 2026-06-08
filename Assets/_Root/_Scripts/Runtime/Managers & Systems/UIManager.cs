@@ -1,13 +1,13 @@
 using System;
 using System.Collections.Generic;
-using PROJECTNAME.UI;
-using PROJECTNAME.Utilities;
-using PROJECTNAME.Utilities.Types;
+using Betrayal.UI;
+using Betrayal.Utilities;
+using Betrayal.Utilities.Types;
 using Sirenix.OdinInspector;
 using UnityEngine;
-using DeviceType = PROJECTNAME.Utilities.Types.DeviceType;
+using DeviceType = Betrayal.Utilities.Types.DeviceType;
 
-namespace PROJECTNAME.Managers
+namespace Betrayal.Managers
 {
 /// <summary>
 ///     Manages global UI elements and input-reactive UI behaviour.

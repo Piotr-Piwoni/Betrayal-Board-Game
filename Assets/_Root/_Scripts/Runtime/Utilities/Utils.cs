@@ -1,7 +1,7 @@
-﻿using PROJECTNAME.Utilities.Types;
+using Betrayal.Utilities.Types;
 using UnityEngine;
 
-namespace PROJECTNAME.Utilities
+namespace Betrayal.Utilities
 {
 public static class Utils
 {

@@ -1,6 +1,6 @@
 using UnityEngine.SceneManagement;
 
-namespace PROJECTNAME.Interfaces
+namespace Betrayal.Interfaces
 {
 /// <summary>
 ///     Defines a contract for objects that need to respond to Unity scene changes.

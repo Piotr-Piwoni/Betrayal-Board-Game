@@ -1,7 +1,7 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace PROJECTNAME.UI
+namespace Betrayal.UI
 {
 [UxmlElement("LinearGradientMask", libraryPath = "Effects/Gradients",
 			 visibility = LibraryVisibility.Visible)]

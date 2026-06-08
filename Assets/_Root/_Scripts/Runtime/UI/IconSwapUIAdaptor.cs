@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using UnityEngine;
 using UnityEngine.UI;
-using DeviceType = PROJECTNAME.Utilities.Types.DeviceType;
+using DeviceType = Betrayal.Utilities.Types.DeviceType;
 
-namespace PROJECTNAME.UI
+namespace Betrayal.UI
 {
 public class IconSwapUIAdaptor : UIAdaptor
 {

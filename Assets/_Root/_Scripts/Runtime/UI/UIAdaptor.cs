@@ -1,9 +1,9 @@
-﻿using PROJECTNAME.Managers;
+using Betrayal.Managers;
 using Sirenix.OdinInspector;
 using UnityEngine;
-using DeviceType = PROJECTNAME.Utilities.Types.DeviceType;
+using DeviceType = Betrayal.Utilities.Types.DeviceType;
 
-namespace PROJECTNAME.UI
+namespace Betrayal.UI
 {
 [HideMonoScript]
 public abstract class UIAdaptor : MonoBehaviour
